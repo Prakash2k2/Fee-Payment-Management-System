@@ -1,0 +1,248 @@
+/* Global Styles */
+:root {
+    --primary-color: #4361ee;
+    --secondary-color: #3f37c9;
+    --success-color: #1db954;
+    --danger-color: #e63946;
+    --warning-color: #ffb703;
+    --info-color: #4cc9f0;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --gray-color: #6c757d;
+    --border-color: #dee2e6;
+    --border-radius: 0.375rem;
+    --box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --font-family: 'Nunito', sans-serif;
+  }
+  
+  body {
+    font-family: var(--font-family);
+    background-color: #f8f9fa;
+    color: #333;
+  }
+  
+  /* General Helpers */
+  .shadow-sm {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+  }
+  
+  .shadow {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+  }
+  
+  /* Navbar Customization */
+  .navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .navbar-brand img {
+    height: 40px;
+    width: auto;
+  }
+  
+  .navbar .icon-button {
+    position: relative;
+    font-size: 1.25rem;
+    color: #555;
+  }
+  
+  /* Sidebar Customization */
+  .sidebar-container {
+    height: calc(100vh - 56px);
+    position: sticky;
+    top: 56px;
+  }
+  
+  .sidebar {
+    height: 100%;
+    overflow-y: auto;
+  }
+  
+  .sidebar .nav-link {
+    color: #555;
+    border-radius: 0.25rem;
+    margin-bottom: 0.25rem;
+    transition: all 0.2s;
+  }
+  
+  .sidebar .nav-link:hover {
+    background-color: rgba(67, 97, 238, 0.1);
+  }
+  
+  .sidebar .nav-link.active {
+    background-color: var(--primary-color);
+    color: white;
+  }
+  
+  /* Button Customization */
+  .btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+  }
+  
+  .btn-primary:hover, .btn-primary:focus {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+  }
+  
+  .btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+  }
+  
+  .btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+  }
+  
+  /* Card Customization */
+  .card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-radius: var(--border-radius);
+  }
+  
+  .card:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-header, .card-footer {
+    background-color: transparent;
+  }
+  
+  /* Form Controls */
+  .form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(67, 97, 238, 0.25);
+  }
+  
+  /* Badge Customization */
+  .badge {
+    font-weight: normal;
+    padding: 0.35em 0.65em;
+  }
+  
+  /* Table Customization */
+  .table {
+    vertical-align: middle;
+  }
+  
+  .table > :not(:first-child) {
+    border-top: none;
+  }
+  
+  /* Dashboard Cards */
+  .dashboard-card {
+    height: 100%;
+    transition: transform 0.2s;
+  }
+  
+  .dashboard-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .dashboard-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 1rem;
+    font-size: 1.5rem;
+  }
+  
+  /* Receipt Customization */
+  .receipt-header h2 {
+    color: var(--primary-color);
+  }
+
+  .offcanvas-body{
+    display: none !important;
+  }
+  
+  @media print {
+    body {
+      background-color: white !important;
+    }
+    
+    .no-print {
+      display: none !important;
+    }
+    
+    .container, .container-fluid {
+      width: 100%;
+      padding: 0;
+      margin: 0;
+    }
+    
+    .card {
+      border: none !important;
+      box-shadow: none !important;
+    }
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 991.98px) {
+    .sidebar-container {
+      display: none;
+    }
+  }
+  
+  /* Input Group */
+  .input-group-text {
+    background-color: #f8f9fa;
+  }
+  
+  /* Spinners */
+  .spinner-border.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+  }
+  
+  /* Footer */
+  footer {
+    margin-top: auto;
+    padding: 1rem 0;
+    background-color: #fff;
+    border-top: 1px solid var(--border-color);
+  }
+  
+  /* Progress bar */
+  .progress {
+    height: 0.5rem;
+    border-radius: 1rem;
+  }
+  
+  /* Custom utility classes */
+  .bg-light-primary {
+    background-color: rgba(67, 97, 238, 0.1);
+  }
+  
+  .bg-light-success {
+    background-color: rgba(29, 185, 84, 0.1);
+  }
+  
+  .bg-light-danger {
+    background-color: rgba(230, 57, 70, 0.1);
+  }
+  
+  .bg-light-warning {
+    background-color: rgba(255, 183, 3, 0.1);
+  }
+  
+  /* Fix for table responsiveness */
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Notification dropdown */
+  .notification-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 1rem;
+  }
