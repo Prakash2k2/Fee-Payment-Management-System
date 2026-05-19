@@ -26,10 +26,7 @@ dist-ssr
 # Environment
 .env
 .env.local
-.env.*.local
+.env.*.local 
 
 
-../User Friendly Login Web Page/
-../cyberguardian-soc-agent/
-../ngowebpage/
 

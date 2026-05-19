@@ -5,7 +5,7 @@
 
 ##  Welcome to Prama Engineering College Fee Payment Portal
 
-> A modern, efficient, and user-friendly fee payment management system designed specifically for educational institutions.
+>  A modern, efficient, and user-friendly fee payment management system designed specifically for educational institutions.
 
 ---
 

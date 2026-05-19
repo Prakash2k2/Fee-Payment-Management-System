@@ -1,7 +1,7 @@
 // Student Routes
 export const studentRoutes = [
     {
-      path: '/student/dashboard',
+      path:  '/student/dashboard',
       name: 'Dashboard',
       icon: 'faHome'
     },
