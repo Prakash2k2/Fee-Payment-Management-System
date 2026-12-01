@@ -147,19 +147,19 @@ Fee-Payment-Management-System/
 
 
 ### Home Page
-![Home Page](public/screenshots/home.png)
+![Home Page](public/screenshot/home.png)
 
 ### Login Page
-![Login Page](public/screenshots/login.png)
+![Login Page](public/screenshot/login.png)
 
 ### Student Dashboard
-![Student Dashboard](public/screenshots/student-dashboard.png)
+![Student Dashboard](public/screenshot/student-dashboard.png)
 
 ### Admin Dashboard
-![Admin Dashboard](public/screenshots/admin-dashboard.png)
+![Admin Dashboard](public/screenshot/admin-dashboard.png)
 
 ### Payment Page
-![Payment Page](public/screenshots/payment.png)
+![Payment Page](public/screenshot/payment.png)
 
 ---
 
